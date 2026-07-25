@@ -1,0 +1,97 @@
+{
+  "name": "dsa-timer",
+  "displayName": "DSA Timer",
+  "description": "A focused timer for DSA problem-solving sessions — pick difficulty & topic, track time, mark Solved or Failed, and review your analytics right inside VS Code.",
+  "version": "1.0.0",
+  "publisher": "abdullahashraf",
+  "icon": "media/icon.png",
+  "galleryBanner": {
+    "color": "#1a1a2e",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "dsa",
+    "timer",
+    "leetcode",
+    "competitive programming",
+    "data structures",
+    "algorithms",
+    "problem solving",
+    "productivity",
+    "coding interview",
+    "tracking"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abdullahashraf/dsa-timer"
+  },
+  "bugs": {
+    "url": "https://github.com/abdullahashraf/dsa-timer/issues"
+  },
+  "homepage": "https://github.com/abdullahashraf/dsa-timer#readme",
+  "license": "MIT",
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "focusTimer.statusBarClick",
+        "title": "DSA Timer: Status Bar Action"
+      },
+      {
+        "command": "focusTimer.openPanel",
+        "title": "DSA Timer: Open Panel"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "focusTimer",
+          "title": "DSA Timer",
+          "icon": "media/clock.svg"
+        }
+      ]
+    },
+    "views": {
+      "focusTimer": [
+        {
+          "type": "webview",
+          "id": "focusTimer.panel",
+          "name": "DSA Timer"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "DSA Timer",
+      "properties": {
+        "focusTimer.idleTimeoutSeconds": {
+          "type": "number",
+          "default": 60,
+          "description": "Seconds without a keystroke before auto tracking pauses"
+        },
+        "focusTimer.requireTyping": {
+          "type": "boolean",
+          "default": true,
+          "description": "If true, auto mode only counts time while you are actively typing, not just while VS Code is focused"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}

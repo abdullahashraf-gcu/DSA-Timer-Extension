@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Compiled output
+out/
+
+# Build artifacts
+*.vsix
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
