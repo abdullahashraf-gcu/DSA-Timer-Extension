@@ -18,7 +18,7 @@ Before each session, you pick:
   `Arrays`, `Strings`, `Linked Lists`, `Stacks & Queues`, `Trees`, `Graphs`, `Dynamic Programming`, `Backtracking`, `Binary Search`, `Two Pointers`, `Sliding Window`, `Hashing`, `Sorting`, `Greedy`, `Heaps`, `Tries`, `Math`
 
 ### Solved / Failed Outcome Marking
-After stopping a session, mark it **Solved** or **Failed** directly in the sidebar. Outcomes are permanent and feed into your analytics.
+After stopping a session, mark it **Solved** or **Failed** directly in the sidebar. Outcomes are permanent and feed into your analytics only after choosing one of these two options.
 
 ### Analytics Panel
 The sidebar panel shows live data:
@@ -56,7 +56,7 @@ All sessions are saved locally to a JSON file in VS Code's extension storage dir
 
 ## Screenshots
 
-> _Screenshots coming soon_
+<img src = "images/demo.png">
 
 ---
 
